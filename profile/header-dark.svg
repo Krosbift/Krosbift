@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Santiago Torifa · Backend Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#121826"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B84FF"/><stop offset=".5" stop-color="#6C63FF"/><stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+    <clipPath id="frame"><rect width="1200" height="300" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+    .orb{animation:drift 18s ease-in-out infinite alternate}
+    .o2{animation-duration:24s;animation-direction:alternate-reverse}
+    .o3{animation-duration:30s}
+    @keyframes drift{0%{transform:translate(0,0)}50%{transform:translate(120px,30px)}100%{transform:translate(-80px,-20px)}}
+    .name{opacity:0;animation:rise 1s .2s cubic-bezier(.2,.7,.2,1) forwards}
+    .role{opacity:0;animation:rise 1s .6s cubic-bezier(.2,.7,.2,1) forwards}
+    @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    .line{opacity:0;animation:cycle 12s infinite}
+    .l2{animation-delay:3s}.l3{animation-delay:6s}.l4{animation-delay:9s}
+    @keyframes cycle{0%{opacity:0;transform:translateY(8px)}4%,21%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-8px)}}
+    .wave{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 3s 1s ease-out forwards,pulse 6s 4s ease-in-out infinite}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    @keyframes pulse{50%{opacity:.35}}
+    .dot{animation:blink 2.4s ease-in-out infinite}
+    @keyframes blink{50%{opacity:.25}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}.line{opacity:0!important}.l1{opacity:1!important}}
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <g filter="url(#blur)" opacity=".55">
+      <circle class="orb" cx="180" cy="60" r="140" fill="#6C63FF"/>
+      <circle class="orb o2" cx="1050" cy="250" r="150" fill="#22D3EE" opacity=".6"/>
+      <circle class="orb o3" cx="760" cy="20" r="110" fill="#A855F7" opacity=".55"/>
+    </g>
+    <path class="wave" d="M0 238 C 150 210, 260 266, 400 238 S 650 206, 800 238 S 1050 270, 1200 232" fill="none" stroke="url(#ink)" stroke-width="2" opacity=".8"/>
+    <g class="t" text-anchor="middle">
+      <text class="name" x="600" y="118" font-size="52" font-weight="700" fill="#F0F6FC">Santiago Torifa</text>
+      <text class="role" x="600" y="160" font-size="20" font-weight="600" fill="url(#ink)" letter-spacing="3">BACKEND DEVELOPER · ALEGRA</text>
+      <g font-size="17" fill="#8B949E">
+        <text class="line l1" x="600" y="200">Turning complex business rules into well-bounded services</text>
+        <text class="line l2" x="600" y="200">Electronic invoicing for SMBs across Latin America</text>
+        <text class="line l3" x="600" y="200">Legacy migrations without downtime</text>
+        <text class="line l4" x="600" y="200">Decisions written down, systems that can evolve</text>
+      </g>
+    </g>
+    <circle class="dot" cx="1160" cy="40" r="5" fill="#3FB950"/>
+  </g>
+</svg>
